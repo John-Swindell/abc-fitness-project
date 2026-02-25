@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    background: #eee;
+}
+
+.wireframe-container {
+    max-width: 375px;
+    margin: 20px auto;
+    background: #fff;
+}
+
+header {
+    flex-direction: column;
+    gap: 10px;
+}
+
+nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+}
+
+.hero-section {
+    flex-direction: column;
+}
+
+.hero-section .hero-img {
+    order: -1;
+    height: 200px;
+}
+
+.grid-section {
+    flex-direction: column;
+}
+
+.box {
+    flex-direction: column;
+    text-align: center;
+}
+
+footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+}
+
+footer div {
+    border-bottom: 1px dotted #ccc;
+    padding-bottom: 10px;
+}
